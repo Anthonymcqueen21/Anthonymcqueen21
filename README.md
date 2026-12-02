@@ -1,13 +1,14 @@
 # Anthony Perez | SOC Analyst Candidate | Blue Team Operations | Principal Security Architect Track
 
 ## Current Focus: Blue Team Operations
-- 🔥 **468-day TryHackMe streak** | Rank 11,041 (Top 1%) | 257 rooms completed | 46 badges earned
-- 🧠 Capability score 67 · Ruby league · 4,986 platform events in the past year
+- 🔥 **490-day TryHackMe streak** | Rank 10,313 (Top 1%) | 269 rooms completed | 47 badges earned
+- 🧠 **Level 14 · GUARDIAN** | Capability score 67 | 36,026 points
 - 📜 **SEC0 & SEC1 Certified** | **SAL1 Training Complete** | **SAL2 Enrolled (23%)**
 - 🎯 **6 years offensive security research bug bounty red-team** → Blue Team transition
 - 📍 Bakersfield, CA → **relocating to Sacramento** | Hybrid & on-site SOC roles
 
 ## Recent Achievement
+- 🛡️ **M365 Sentry Badge** — *"Hunt and detect M365 threats with logs."* M365 log-based threat hunting (November 2026)
 - 🛡️ **Domain Guardian Badge** — *"Every AD attack, caught in the logs."* Active Directory attack detection, SOC Level 2 (November 2026)
 - 🏅 **ELKsquisite Badge** — Completed Slingshot challenge (October 24th, 2026)
 - ✅ **4 learning paths completed** — SOC Level 1 · Cyber Security 101 · Pre Security · Jr Penetration Tester
@@ -16,8 +17,9 @@
 - **SIEM**: Splunk, ELK Stack, log analysis, threat hunting
 - **Detection**: MITRE ATT&CK, IOC analysis, alert triage, detection engineering
 - **Response**: Incident response, digital forensics, security operations
+- **Identity & Cloud**: Active Directory attack detection, Microsoft 365 log analysis, Entra concepts
 - **Networking**: TCP/IP, Wireshark, network traffic analysis
-- **Tools**: Nmap, Burp Suite, Dirbuster, John the Ripper, OSINT frameworks, Python scripting, Commix, SQLMap, XSStrike, and SSRFMap.
+- **Tools**: Nmap, Burp Suite, Dirbuster, John the Ripper, OSINT frameworks, Python scripting, Commix, SQLMap, XSStrike, SSRFMap
 
 ## Certification Roadmap (2 Down, 6 To Go)
 
